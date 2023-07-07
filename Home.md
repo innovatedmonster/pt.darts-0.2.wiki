@@ -6,8 +6,8 @@
 
 **aim:** darts+lsq;  
 
-1. darts+朴素qat;  
-2. darts+lsq;
+exp1. darts+朴素qat;  
+exp2. darts+lsq;
 
 ## Details
 
