@@ -38,15 +38,6 @@ exp2. darts+lsq;
     ><p>结论：resnet模块可以直接用朴素量化，细节就是混合算子中每种算子对应有自己独立的s1,s2和z1,z2，但共用同一个s3。注意：这样我得到的是公式(2)中的临时特征图，而不是公式(1)中的特征图。
     
 
-## Requirements
-
-- python 3
-- pytorch >= 0.4.1
-- graphviz
-    - First install using `apt install` and then `pip install`.
-- numpy
-- tensorboardX
-
 ## Command Usage
 ```
 nohup python search.py --name cifar10 --dataset cifar10 --batch_size 32 --w_lr 0.07 --epochs 100  >/dev/null 2>&1 &
