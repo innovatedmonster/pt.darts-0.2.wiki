@@ -13,7 +13,7 @@ exp2. darts+lsq;
 
 **我怎么改darts和quantization的代码？**
 
-1. 继承并写新的量化算子:候选算子、混合算子即加法操作、其他(Linear、adaptiveAvg、StdConv)，共9个；
+1. 继承并写新的量化算子：候选算子、混合算子即加法操作、其他(Linear、adaptiveAvg、StdConv)，共9个；
 2. 重写model模块即search_cnn模块、search_cells以及ops；
 3. 将训练的forward替换成量化训练的quantize_forward；
 4. 写个FakeQuantize类来处理反向传播问题；
